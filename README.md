@@ -100,8 +100,3 @@ python port_scanner.py <your-ip>/24 -p 1-500
 
 This tool is intended for **educational purposes** and for scanning networks **you own or have explicit permission to test**. Unauthorized port scanning may be illegal in your jurisdiction.
 
----
-
-## License
-
-MIT License — free to use and modify.
